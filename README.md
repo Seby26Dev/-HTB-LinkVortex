@@ -103,7 +103,7 @@ https://github.com/0xDTC/Ghost-5.58-Arbitrary-File-Read-CVE-2023-40028
 ./CVE-2023-40028 -u admin@linkvortex.htb -p OctopiFociPilfer45 -h http://linkvortex.htb/
 ```
 
-### Looks like we can read file , i find on goone some sensible file and find this "/var/lib/ghost/config.production.json"
+### Looks like we can read file , i search on google for some sensible file and find this "/var/lib/ghost/config.production.json"
 
 
 <img width="836" height="421" alt="image" src="https://github.com/user-attachments/assets/f7d6642a-9f00-41e6-ae9c-69cf77bdc2fb" />
